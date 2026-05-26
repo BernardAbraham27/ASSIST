@@ -1,0 +1,9 @@
+<resources>
+    <color name="purple_700">#7C53FF</color>
+    <color name="purple_800">#5B3BDB</color>
+    <color name="purple_200">#C4B7FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F9F8FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="textPrimary">#111827</color>
+</resources>
