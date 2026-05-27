@@ -1,0 +1,12 @@
+.vscode/
+
+# Android/Gradle local and generated files
+mobile/.gradle/
+mobile/.gradle-user-home/
+mobile/app/build/
+mobile/local.properties
+
+# Local inspection artifacts
+mobile/fixed-wrapper-list.txt
+mobile/plugin-list.txt
+mobile/wrapper-list.txt
